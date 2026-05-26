@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--CSS file-->
+        <link rel="stylesheet" href="CSS/purchase.css" >
+        <!--google fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Fredoka:wght@300..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+   
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Fredoka:wght@300..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+
+        <!--font awsome cdn ---icons-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        
+        <!--favicon-->
+        <link rel="icon" href="logo/logo.png" type="image/x-icon">
+
+        <title>PetMood | Purchase</title>
+    </head>
+
+    <body>
+    
+
+        <header>
+
+            <img class="logo" src="logo/logo.png" alt="logo image">
+    
+            <nav>
+    
+                <ul class="nav-links">
+                    <li><a href="Homepage.html">Home</a></li>
+                    <li><a href="Overview.html"> Overview</a></li> 
+                    <li><a href="Purchase.html">Purchase</a></li>
+                    <li><a href="FAQ.html">FAQ</a></li>
+                    <li><a href="Form.html"> Community</a></li>
+            
+                 <li><a class="subscribe-button" href="Form.html">Subscribe</a></li>
+                 </ul>
+                 
+    
+            </nav>
+           
+              <!--hamburger menu-->  
+              <label id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+             </label>
+        </header>
+        
+        <!--pop-up content-->
+        <div id="pop-up">
+            <div class="popup-content">
+                <span class="close_button"><i class="fa-solid fa-x"></i></span>
+                <h2>Special Offer!</h2>
+                <p>Subscribe now and get 20% off your first order.</p>
+                <a class="pop-up-button" href="Form.html">Subscribe now</a>
+               
+            </div>
+        
+        </div>
+
+        
+        <div id="content">
+        
+            <!-- Product Image -->
+        <div class="collar-pic">
+            <div id="collar-pic-blue">
+                <img class="collar-image-blue" src="illustrations/collar.png" alt="illustration of a blue petmood smart collar">
+                <br>
+            </div>
+            <div id="collar-pic-red">
+                <img class="collar-image-red" src="illustrations/red collar.png" alt="illustration of a red petmood smart collar">
+            </div>
+        </div>
+            <!-- Product Information -->
+            <div id="product-introduction">
+                   <h1>PetMood Smart Collar</h1>
+               
+                   <div class="brief-introduction">
+                    PetMood Smart Collar - Adjustable Smart Pet Collar with Emotion Tracking, Available in Blue and Red
+                   </div>
+
+                <div class="price-container">
+
+                    <div class="price">
+                        <span class="price" style="color: gray;">Price:</span>
+                        <span class="price-value" style="color: black; font-weight: bold;">$199.00</span>
+                    </div>
+                    <div class="shipping-fee">
+                            <span style="color: grey">Shipping Fee:</span>&nbsp;
+                            <span style=" color: #212F40;font-weight: bold;">$15.00</span>
+                    </div>
+                </div>
+         
+
+                    <div class="shipping-container">
+                        <span class="store-promotion" style="color: grey;">Store Promotion:</span>
+                        <span class="store-information" style="color: black; font-weight: bold;">Free shipping on orders over $199</span>
+                    </div>
+
+                    <div class="total-reviews">
+                                <span style="color: grey;">Total Reviews:</span>&nbsp;
+                                <span style="color: black; font-weight: bold;">30</span>
+                    </div>
+             
+                    
+                            <div class="size-container">
+                                <span style="color:grey;">Size:</span>
+                                <button id="small" class="shopping-button">Small</button>
+                                <button id="medium" class="shopping-button">Medium</button>
+                                <button id="large" class="shopping-button">Large</button>
+                                <br>
+                            <div class="size-guide" >
+                                <a href="#"> (Size My Collar)</a>
+                            </div>
+                            </div>
+
+                            <div class="color-container">
+                                <span style="color:grey;">Color Options:</span>
+                                <div class="color-button">
+                                    <button id="shopping-button-blue" class="shopping-button2">Blue</button>
+                                    <button id="shopping-button-red" class="shopping-button2">Red</button>
+                                </div>
+                            </div>
+                        
+                            <div class="quantity-container">
+                               <label for="Quantity"style="color:grey ">Quantity:</label>
+                               <select id="Quantity">
+                                   <option>1</option>
+                                   <option>2</option>
+                                   <option>3</option>
+                                   <option>4</option>
+                                   <option>5</option>
+                               </select>
+                               <span class="stock-info" style="color:gray" font-size:17px>（Stock: 100）</span>
+                            </div>
+                            <div class="buy">
+                                <a class="buying-button" href="Form.html">Buy Now</a>
+                            </div>
+
+                        
+                    <div class="review">
+                        
+                        <div class="rating-section">
+                            <img class="star-rating" src="illustrations/star rating.png" alt="five stars rating"> 
+                            <p> (27)</p>
+                            <div class="review-wirting">
+                            <i class="fa-solid fa-pen-nib"></i>
+                            <p >Write your review</p>
+                             </div>
+                        </div>
+
+                        <div class="review-section">
+                            <p>Dorothea: The battery life of this collar is amazing! A single charge lasts a really long time, and it even gives a helpful low-battery reminder. My pets find it super comfortable to wear, and it fits perfectly with adjustable sizes—both for my large dog and my small dog. I absolutely love it! </p>
+                            <img class="review-pic" src="images/review pic.png" alt="2 puppies outdoors with “We Love It!” text bubble.">
+                            <p>...</p>
+                        </div>
+                    </div>
+               
+            </div>
+                
+            </div>
+   
+
+            <div class="footer">
+
+                <div class="Contact-us">
+                  
+                    <div class="footer-headline">Get in touch</div>
+                </div>
+            
+                <div class=" whole-section">
+        
+                <div class="privacy-section">
+                    <h3>Privacy and Terms</h3>
+                 <div class="privacy-container">
+                     <ul class="Privacy">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#"> Terms of Use</a></li> 
+                        <li><a href="#">Cookie Settings</a></li>
+                     </ul>
+                 </div>
+                </div>
+             
+            
+                <div class="Media-section">
+               
+                    <h3>Social Media</h3>
+                 <div class="Media-container">
+            
+                    <div class="insta-container">
+                    <i class="fa-brands fa-square-instagram"></i>   
+                    <p>Instagram</p>
+                    </div>
+            
+            
+                    <div class="Linkedin-container">
+                    <i class="fa-brands fa-linkedin"></i> 
+                    <p>Linkedin</p>
+                    </div>
+            
+                   <div class="facebook-container">
+                    <i class="fa-brands fa-facebook"></i>
+                    <p>Facebook</p>
+                   </div>
+                   
+                 </div>
+            
+                </div>
+            
+            
+                <div class="Address-section">
+                <h3> Address</h3>
+            
+                <div class="Address-container">
+              
+               <p> centennial college <br> 951 Carlaw Ave, Toronto, ON M4K 3M2</p>
+                </div> 
+                </div>
+        
+            </div>
+        <!--js file-->
+        <script src="js/purchase.js"></script>
+
+    </body>
+</html>

@@ -1,0 +1,455 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+ 
+}
+
+header{
+    font-family: Fredoka;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:100%;
+    height:120px;
+    font-size: 20px;
+    background-color:#dac8b8;
+}
+.logo{
+    width: 135px;
+    height:auto;
+    padding-left: 30px;
+}
+
+.nav-links {
+    display:flex;
+ 
+}
+.nav-links li {
+    margin: 0 10px; 
+    padding: 10px 20px;
+    position: relative;
+    list-style-type: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color:  rgb(52, 52, 52);
+    font-size: 20px;
+    padding: 10px 30px;
+}
+.subscribe-button{
+    background-color: #dc986e;
+    border: none;
+    border-radius: 20px;
+    color:  rgb(52, 52, 52);
+    padding:15px;
+}
+.subscribe-button:hover{
+    background-color:#ffead8 ;
+    transition:  all 0.1s ease 0.1s;
+    transform: scale(1.1);
+    color: black;
+    box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+}
+.nav-links a:hover{
+    transition:  all 0.1s ease 0.1s;
+    text-decoration: none;
+}
+
+/*hamburger menu*/
+#hamburger{
+    margin:40px;
+    font-size:20px;
+    display:none;
+    
+}
+ /* Focus styles */
+  nav ul li a:focus {
+    outline: none;
+    background-color: #dc986e;
+    border-radius: 20px;
+    color:black;
+  }
+  
+  /* Enhanced focus style for keyboard users */
+  nav ul li a.keyboard-focused {
+    box-shadow: 0 0 5px 2px #dc986e ;
+  }
+  
+@media (max-width:1250px){
+    #hamburger{
+        display: block;
+    }
+    .nav-links{
+        display:none;
+        flex-direction: column;
+        gap:20px;
+        position:absolute;
+        width:100%;
+        left:0px;   
+        right:0px;
+        height:170vh;
+        background-color:#dac8b8;
+        top: 110px;
+        text-align: center;
+       
+       
+        
+    }
+    .nav-links.show{
+        display:flex;
+        z-index: 1;
+        
+    }
+ 
+}
+@media (max-width: 870px){
+    #content{
+        display: flexbox;
+    }
+}
+    
+
+/*pop-up*/
+#pop-up{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    justify-content: center;
+    align-items: center;
+    display:none;
+    z-index: 100;
+}
+
+.popup-content{
+    position: relative;
+    animation: pop-in 0.3s ease-out;
+    background-color: #fffaf0;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width:500px;
+    height:180px;
+    padding: 30px;
+    overflow: hidden;
+    text-align: center;
+}
+.pop-up-button{
+    border:none;
+    padding:10px;
+    background-color: #dc986e;
+    font-size: 20px;
+    border-radius: 10px;
+    margin-top: 80px;
+}
+.pop-up-button:hover{
+    transform: scale(1.1);
+    text-decoration: none;
+    color: white;
+}
+h2{
+    margin-bottom: 10px;
+    color: black;
+}
+
+p{
+    margin-bottom: 20px;
+    color: black;
+}
+
+.close_button{
+    position: absolute;
+    top:20px;
+    right:20px;
+    cursor: pointer;
+    display: block;
+}
+
+@keyframes pop-in {
+    from{
+        transform:scale(0.1);
+        opacity: 0;
+    }
+    to{
+        transform:scale(1);
+        opacity: 1;
+    }
+}
+body{
+   
+    background-color: #fffaf0;
+    font-family: "PT Sans";
+    overflow-x: hidden;/* not sure if i can use this */
+}
+#content{
+   
+    height:1300px;
+    background-color:#fffaf0 ;
+    display: flex;
+
+    
+}
+.collar-pic{
+    width:40%;
+    margin-top: 60px;
+    margin-left: 120px;
+}
+.collar-image-red,.collar-image-blue{
+    width: 100%; 
+    min-width: 250px;
+    margin: 15px auto; 
+    display: block; 
+}
+
+#product-introduction{
+    font-display: flex;
+    width:60%;
+    height:750px;
+    float:right;
+    margin-top: 60px;
+    margin-left:100px;
+}
+.brief-introduction{
+    font-size: 17px;
+    padding: 0px;
+    width:620px;
+}
+.price-container{
+    font-size: 17px;
+    margin-top: 10px;
+    width:600px;
+    background-color: #ede7e7;
+    padding:15px;
+}
+.shipping-container{
+    font-size: 17px;
+    margin-top: 10px;
+    padding:10px;
+}
+.total-reviews{
+    font-size: 17px;
+    padding-left: 10px;
+}
+.size-container{
+    margin-top: 20px;
+    margin-left: 10px;
+    font-family: 17px;
+    width:600px;
+}
+.size-guide a{
+    color: grey;
+    text-decoration: underline;
+}
+.size-guide a:hover{
+    color: #dac8b8;
+}
+.color-container{
+    font-size: 17px;
+    margin: 10px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+
+#shopping-button-red,#shopping-button-blue,.shopping-button{
+    width:170px;
+    height:30px;
+    font-size:15px;
+    padding: 5px;
+    margin:5px 5px 5px 5px;
+    padding: 2px;
+    background: white;
+    border:1px solid black;
+    cursor: pointer;
+}
+.shopping-button:hover,#shopping-button-red:hover,#shopping-button-blue:hover{
+    border:2px inset #000000;
+    transform: scale(1.02);
+}
+.shopping-button.selected,
+.shopping-button2.selected {
+  border: 2px inset #000000;
+  transform: scale(1.02);
+}
+select {
+    width:170px;
+    height:30px;
+    text-align: center;
+    font-size:15px;
+    padding: 5px;
+    margin:5px 5px 5px 5px;
+    background: white;
+    border:1px solid black;
+    cursor: pointer;
+}
+.quantity-container{
+    margin: 10px;
+}
+.quantity-button {
+    width:20px;
+    height:30px;
+    font-size:17px;
+    background: white;
+    border:1px solid black;
+    cursor: pointer;
+}
+.buying-button{
+    display: block;
+    text-align: center;
+    align-items: center;
+    padding: 8px;
+    margin: 20px 5px;
+    width:150px;
+    height:45px;
+    color:rgb(34, 30, 30);
+    font-size:20px;
+    background: #dc986e;
+    border: none;
+    border-radius: 10px;
+}
+.buying-button:hover{
+    transform: scale(1.02);
+    text-decoration: none;
+    color: black;
+}
+.review{
+    width: 600px;
+    background-color: rgb(255, 255, 248);
+    margin-top: 30px;
+    margin-right: 200px;
+    margin-bottom: 10px;
+
+}
+.rating-section{
+    display: flex;
+    padding: 10px;
+    text-align: center;
+}
+.rating-section p{
+    margin-top: 20px;
+}
+
+.star-rating{
+    width:120px;
+}
+
+.review-wirting{
+    display: flex;
+    align-items: center;
+    gap:8px;
+    margin-left: 50px;
+    color:black;
+    font-size: 16px;
+}
+.review-wirting:hover{
+    text-decoration: underline;
+    color: grey;
+}
+.review-wirting:hover p {
+    color: grey;
+}
+.review-section p{
+    display: flex;
+    color: grey;
+    padding:10px 10px 10px 30px;
+    margin-right: 50px;
+    font-size: 16px;
+    
+}
+.review-pic{
+    width: 300px;
+   margin-left: 30px;
+}
+
+.footer{
+    width:100%;
+    background-color:#dac8b8;
+    color: black;
+    padding: 20px;
+    font-family: "PT Sans";
+    padding-bottom: 50px;
+    margin-top: 0px;
+    
+    
+}
+.whole-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+.footer-headline{
+    font-family: Fredoka ;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 500;
+    padding-top: 25px;
+    padding-bottom: 40px;
+
+}
+.contact-us {
+    padding-top: 10px;
+    color:black;
+    text-align: center;
+    letter-spacing: 1px;
+    padding-bottom: 20px;
+    
+}
+.privacy-section,h3{
+   font-size: 20px;
+   padding-left: 25px;
+}
+.privacy-container{
+    margin-top:15px;
+    font-size: 15px;
+    color:black;
+    padding-left: 25px;
+}
+
+.privacy,li,a{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    padding: 1.5px;
+}
+.privacy, a:hover{
+    text-decoration: underline;
+    color:#fffaf0;
+}
+ .Media-section,h3{
+    font-size: 20px;
+ }
+ .Media-container{
+    margin-top:15px;
+    font-size: 15px;
+    color:black;
+ }
+ .insta-container, .Linkedin-container,.facebook-container{
+    display: flex;
+    margin-top: 1.5px;
+    gap:5px;
+    padding: 1.5px;
+    margin-left: 25px;
+
+
+
+ }
+ .insta-container:hover, .Linkedin-container:hover,.facebook-container:hover{
+    text-decoration: underline;
+    color:#fffaf0;
+ }
+ .insta-container p:hover, .Linkedin-container p:hover,.facebook-container p:hover{
+    color:#fffaf0;
+ }
+ .Address-section,h3{
+    font-size: 20px;
+ }
+ .Address-container{
+     margin-top:15px;
+     font-size: 15px;
+     color:black;
+ }

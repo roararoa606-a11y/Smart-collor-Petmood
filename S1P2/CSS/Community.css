@@ -1,0 +1,255 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #fffaf0;
+}
+
+/*navigation bar*/
+header {
+    font-family: Fredoka;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 120px;
+    font-size: 20px;
+    background-color: #dac8b8;
+}
+
+.logo {
+    width: 135px;
+    height: auto;
+    padding-left: 30px;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 10px; 
+    padding: 10px 20px;
+    position: relative;
+    list-style-type: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 10px 30px;
+}
+
+.subscribe-botton {
+    background-color: #dc986e;
+    border: none;
+    border-radius: 20px;
+    color: black;
+    padding: 15px;
+}
+
+.subscribe-botton:hover {
+    background-color: #ffead8 ;
+    transition: all 0.1s ease 0.1s;
+    transform: scale(1.1);
+    color: black;
+    box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-links a:hover {
+    text-decoration: none 1.5px;
+    transition: all 0.1s ease 0.1s;
+}
+
+/*hamburger menu*/
+#hamburger{
+    margin:40px;
+    font-size:20px;
+    display:none;
+}
+
+/*focus style*/
+nav ul li a:focus {
+    outline: none;
+    background-color: #dc986e;
+    border-radius: 20px;
+    color: black;
+}
+  
+/*enhanced focus style for keyboard users*/
+nav ul li a.keyboard-focused {
+    box-shadow: 0 0 5px 2px #dc986e;
+}
+  
+@media (max-width:1250px){
+    #hamburger {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        gap: 20px;
+        position: absolute;
+        width: 100%;
+        left: 0px;   
+        right: 0px;
+        height: 145vh;
+        background-color: #dac8b8;
+        top: 110px;
+        text-align: center; 
+    }
+
+    .nav-links.show {
+        display: flex;
+        z-index: 1;
+    }
+}
+
+/*story content*/
+.story{
+    text-align: left;
+    border: 2.5px solid #784828;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 27px 17%;
+    font-family: open sans;
+}
+
+.story-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.community-image, .community-illustration{
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+h1{
+    color: #784828;
+    font-family: Fredoka;
+    font-size: 50px;
+    text-align: center;
+    padding: 15px 20px;
+}
+
+h2{
+    color: #784828;
+    font-family: Fredoka;
+    font-size: 25px;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+h4{
+    color: #784828;
+    font-family: Open Sans;
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.story p{
+    color: black;
+    font-family: Open Sans;
+    font-size: 18px;
+}
+
+/*footer*/
+.footer {
+    width: 100%;
+    background-color: #dac8b8;
+    color: black;
+    padding: 20px;
+    font-family: "PT Sans";
+    padding-bottom: 50px;
+    margin-top: 0px;
+}
+
+.whole-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.footer-headline {
+    font-family: Fredoka ;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 500;
+    padding-top: 25px;
+    padding-bottom: 40px;
+}
+
+.contact-us {
+    padding-top: 10px;
+    color: black;
+    text-align: center;
+    letter-spacing: 1px;
+    padding-bottom: 20px;
+}
+
+.privacy-section,h3{
+    font-size: 20px;
+    padding-left: 25px;
+}
+
+.privacy-container{
+    margin-top:15px;
+    font-size: 15px;
+    color:black;
+    padding-left: 25px;
+}
+
+.privacy,li,a{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    padding: 1.5px;
+}
+
+.privacy, a:hover {
+    text-decoration: underline;
+    color:#fffaf0;
+}
+
+.Media-section, h3 {
+    font-size: 20px;
+}
+
+.Media-container {
+    margin-top: 15px;
+    font-size: 15px;
+    color: black;
+}
+
+.insta-container, .Linkedin-container, .facebook-container {
+    display: flex;
+    align-items: center;
+    gap:10px;
+    margin-top: 10px;
+}
+
+.insta-container:hover, .Linkedin-container:hover, .facebook-container:hover {
+    text-decoration: underline;
+    color:#fffaf0;
+}
+
+.Address-section, h3 {
+    font-size: 20px;
+}
+
+.Address-container {
+    margin-top:15px;
+    font-size: 15px;
+    color:black;
+}
